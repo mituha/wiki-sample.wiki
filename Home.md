@@ -9,6 +9,9 @@ https://docs.github.com/ja/communities/documenting-your-project-with-wikis/addin
 [リポジトリとしてのClone方法](https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
 hoge.wiki.git と .wiki.git にすれば良い模様。
 
+`.md`をつけてのリンク
+[新しいページ](新しいページ.md)
+
 
 
 
