@@ -3,3 +3,12 @@ Welcome to the wiki-sample wiki!
 最初のページ
 
 [リンク](新しいページ)
+
+https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
+
+[リポジトリとしてのClone方法](https://docs.github.com/ja/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
+hoge.wiki.git と .wiki.git にすれば良い模様。
+
+
+
+
